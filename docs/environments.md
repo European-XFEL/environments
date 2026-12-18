@@ -1,6 +1,6 @@
 # Environments
 
-Environments can be activated either via the module system or via the conda/mamba activate command. Internally the module system just calls the relevant Conda activate commands for you when you load a module, but some may prefer to directly use the Conda commands.
+Environments can be activated via the module system.
 
 ## Module System
 

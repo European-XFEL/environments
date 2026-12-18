@@ -23,7 +23,7 @@ jobs:
 
       - uses: ./.github/setup
         with:
-          python-version: 3.8
+          python-version: 3.13
 
       - run: poetry run poe docs build
 

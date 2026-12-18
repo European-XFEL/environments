@@ -29,7 +29,7 @@ $ python3 ...
 
 1. Got to <https://max-jhub.desy.de>.
 2. Start a session.
-3. Select `exfel` to get our current environment.
+3. Use the "xfel (current)" kernel to get our current Python environment.
 
 !!! info "More Information"
 
