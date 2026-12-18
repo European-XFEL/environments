@@ -19,7 +19,7 @@ jobs:
   build-and-upload:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: ./.github/setup
         with:
@@ -27,7 +27,7 @@ jobs:
 
       - run: poetry run poe docs build
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           path: ./site
 
@@ -40,7 +40,7 @@ jobs:
       group: deploy
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           ref: gh-pages
 
@@ -50,7 +50,7 @@ jobs:
           git checkout -- pr || true
           git status -sb
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
 
       - name: Update
         run: |
