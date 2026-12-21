@@ -9,7 +9,7 @@ Each environment directory will have a few files:
 - `pixi.toml` - manually curated, defines what packages we want to be installed, along with the required version ranges.
 - `pixi.lock` - managed by Pixi, lists every package installed in the environment, with precise versions.
 
-The Pixi tool is installed in a separate module (`module load pixi`). This is required to create or modify the Python environments, but not to use them.
+The Pixi tool is installed in a separate module (`module load exfel pixi`). This is required to create or modify the Python environments, but not to use them.
 
 ## Creating a New Specification
 
