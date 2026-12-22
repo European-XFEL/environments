@@ -48,6 +48,7 @@ jobs:
 
       - name: Add/Update Preview
         run: |
+          ls -lh
           mkdir -p pr
           rm -rf pr/${{ github.event.number }}
           mv artifact pr/${{ github.event.number }}
