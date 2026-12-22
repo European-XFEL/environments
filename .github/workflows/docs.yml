@@ -51,6 +51,8 @@ jobs:
           git status -sb
 
       - uses: actions/download-artifact@v8
+        with:
+          path: artifact
 
       - name: Update
         run: |
