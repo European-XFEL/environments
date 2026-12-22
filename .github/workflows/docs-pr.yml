@@ -44,11 +44,18 @@ jobs:
         with:
           ref: gh-pages
 
+      - name: See files
+        run: |
+          ls -lh
+
       - uses: actions/download-artifact@v8
+        with:
+          path: artifact
 
       - name: Add/Update Preview
         run: |
           ls -lh
+          ls -lh artifact/
           mkdir -p pr
           rm -rf pr/${{ github.event.number }}
           mv artifact pr/${{ github.event.number }}
