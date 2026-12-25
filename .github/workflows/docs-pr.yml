@@ -71,7 +71,7 @@ jobs:
       url: https://${{ github.repository_owner }}.github.io/${{github.event.repository.name}}/pr/${{ github.event.number }}
     needs: deploy
     steps:
-      - uses: marocchino/sticky-pull-request-comment@v2
+      - uses: marocchino/sticky-pull-request-comment@v4
         with:
           message: |
             View preview here - ${{ env.url }} (build for ${{ github.event.pull_request.head.sha }})

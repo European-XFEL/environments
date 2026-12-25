@@ -50,7 +50,7 @@ jobs:
       pull-requests: write
     needs: remove-preview-files
     steps:
-      - uses: marocchino/sticky-pull-request-comment@v2
+      - uses: marocchino/sticky-pull-request-comment@v4
         with:
           append: true
           message: |
